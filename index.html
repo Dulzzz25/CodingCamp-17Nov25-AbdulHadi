@@ -7,17 +7,89 @@
 
     <!-- CSS External -->
     <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
 
   <body>
     <!-- Header Content -->
-    <header></header>
+    <header class="main-header">
+      <!-- Logo Icon -->
+      <div class="logo-icon"></div>
+
+      <!-- Navigation Menu -->
+      <nav class="flex">
+        <a class="border p-[4px] rounded" href="">Home</a>
+        <a class="border p-[4px] rounded" href="">Our Profile</a>
+        <a class="border p-[4px] rounded" href="">Portofolio</a>
+        <a class="border p-[4px] rounded" href="">Message Us</a>
+      </nav>
+    </header>
 
     <!-- Main Content -->
-    <main></main>
+    <main>
+      <!-- Home Page -->
+      <section id="home-page" class="min-h-[500px] text-center content-center">
+        <h2 class="text-xl font-bold" id="welcome-speech">
+          Welcome to Our Website
+        </h2>
+        <p class="mt-2">
+          We are glad to have you here. Explore our service and offerings.
+        </p>
+      </section>
+      <hr />
+
+      <!-- Our Profile Page -->
+      <section
+        id="our-profile-page"
+        class="min-h-[500px] text-center content-center"
+      >
+        <h2 class="text-xl font-bold">About RevoU</h2>
+      </section>
+      <hr />
+
+      <!-- Portofolio Page -->
+      <section
+        id="portofolio-page"
+        class="min-h-[500px] text-center content-center"
+      >
+        <h2 class="text-xl font-bold">Portofolio RevoU</h2>
+      </section>
+      <hr />
+
+      <!-- Message Page -->
+      <section id="message-us-page" class="min-h-[500px] p-8">
+        <header>
+          <h2 class="text-xl font-bold">Message Us</h2>
+          <p class="mt-2 mb-5">
+            Have Questions or want to work with us ? Send us a message
+          </p>
+        </header>
+        <form id="formPesan" onsubmit="return kirimForm()">
+          <label>Nama:</label><br />
+          <input type="text" id="nama" class="border rounded" /><br />
+          <span id="errNama" class="error"></span><br />
+
+          <label>Email:</label><br />
+          <input type="text" id="email" class="border rounded" /><br />
+          <span id="errEmail" class="error"></span><br />
+
+          <label>Pesan:</label><br />
+          <textarea id="pesan" class="border rounded"></textarea><br />
+          <span id="errPesan" class="error"></span><br />
+
+          <button type="submit">Kirim</button>
+        </form>
+
+        <div id="hasil"></div>
+      </section>
+    </main>
 
     <!-- Footer Content -->
-    <footer></footer>
+    <footer>
+      <span>&copy;2025 Mini Project RevoU</span>
+    </footer>
 
     <!-- JS External -->
     <script src="js/script.js"></script>

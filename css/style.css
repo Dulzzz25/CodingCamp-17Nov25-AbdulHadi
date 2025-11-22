@@ -1,0 +1,36 @@
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: grey;
+}
+
+.logo-icon {
+  height: 75px;
+  width: 75px;
+  background-image: url(../img/logo_revou.png);
+  background-size: cover;
+}
+
+#our-profile-page {
+  background-color: grey;
+}
+
+.error {
+  color: red;
+  margin-top: 5px;
+}
+
+#hasil {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  display: none;
+  color: grey;
+}
+
+footer {
+  background-color: grey;
+  padding: 10px;
+}
